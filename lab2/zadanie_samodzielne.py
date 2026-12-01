@@ -1,7 +1,7 @@
 from sklearn.datasets import load_iris
 import matplotlib.pyplot as plt
 
-from lab2.MyPCA import MyPCA
+from project.implementations.myPCA import MyPCA
 
 iris = load_iris()
 X = iris.data

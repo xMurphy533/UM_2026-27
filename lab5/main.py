@@ -1,8 +1,8 @@
 import numpy as np
 
-from lab5.myHopfield import MyHopfieldNetwork
-from lab5.wzorce import pattern_H, pattern_X, pattern_T, zaszumioneH
-from lab5.wzorce import patterns_2d, more_patterns
+from project.experiments.myHopfield import MyHopfieldNetwork
+from lab5.wzorce import pattern_H, zaszumioneH
+from lab5.wzorce import patterns_2d
 
 N = 25
 

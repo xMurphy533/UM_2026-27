@@ -1,6 +1,6 @@
 from sklearn.datasets import make_blobs
 import numpy as np
-from lab3.MySVM import LinearSVM
+from project.implementations.mySVM import LinearSVM
 
 RANDOM_STATE = 42
 

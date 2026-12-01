@@ -2,7 +2,7 @@ import numpy as np
 from sklearn.datasets import load_iris
 from sklearn.preprocessing import StandardScaler
 
-from lab4.myHebb import MyHebbClassifier
+from project.implementations.myHebb import MyHebbClassifier
 
 X_BRAMKI = np.array([
     [-1, -1],

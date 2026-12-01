@@ -1,5 +1,5 @@
 from sklearn.datasets import load_iris
-from MyPCA import MyPCA
+from project.implementations.myPCA import MyPCA
 from sklearn.decomposition import PCA
 
 iris = load_iris()
