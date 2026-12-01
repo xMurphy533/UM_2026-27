@@ -1,6 +1,6 @@
 import numpy as np
 
-from project.experiments.myHopfield import MyHopfieldNetwork
+from project.implementations.myHopfield import MyHopfieldNetwork
 from lab5.wzorce import pattern_H, zaszumioneH
 from lab5.wzorce import patterns_2d
 
