@@ -4,6 +4,7 @@ version = "0.1.0"
 description = "Add your description here"
 requires-python = ">=3.12"
 dependencies = [
+    "hopfieldnetwork>=1.0.1",
     "matplotlib>=3.11.2",
     "notebook>=7.6.5",
     "numpy>=2.5.3",

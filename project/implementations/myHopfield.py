@@ -1,7 +1,7 @@
 import numpy as np
 
 class MyHopfieldNetwork:
-    def __init__(self, weights_, neurony, ilosc_iteracji):
+    def __init__(self, weights_, neurony, ilosc_iteracji, ):
         self.weights_ = weights_
         self.neurony = neurony
         self.energia = None
@@ -20,7 +20,6 @@ class MyHopfieldNetwork:
         self.weights_ = macierz_wag
 
     def predict(self, state):
-        n = 0
         state = np.asarray(state).flatten().copy()
         historia_stanow = [state.copy()]
         historia_energii = [self.energy(state)]
