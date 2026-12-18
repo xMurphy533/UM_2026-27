@@ -3,10 +3,12 @@ import numpy as np
 
 class MyBaggingClassifier:
     def __init__(self,
+                 estimator,
                  n_estimators,
                  max_samples,
                  boostrap,
                  random_state):
+        self._estimator = estimator
         self._n_estimators = n_estimators
         self._max_samples = max_samples
         self._boostrap = boostrap
@@ -24,7 +26,7 @@ class MyBaggingClassifier:
             rozmiar_probki = int(liczba_wierszy - (liczba_wierszy - self._max_samples))
         zespol = []
         for n in range(self._n_estimators):
-            zespol.append(MyDecisionTreeClassifier(max_depth=3))
+            zespol.append(self._estimator)
 
         probki = []
         for model in zespol:
