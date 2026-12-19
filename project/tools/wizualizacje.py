@@ -146,3 +146,18 @@ def plot_linear_model(X, y, model, title):
     plt.legend()
     plt.grid()
     plt.show()
+
+def porownanie_svm(ax, X, y, w, b, title):
+    ax.scatter(X[y == -1, 0], X[y == -1, 1], label="klasa -1")
+    ax.scatter(X[y == 1, 0], X[y == 1, 1], label="klasa 1")
+
+    x = np.linspace(X[:, 0].min() - 0.5, X[:, 0].max() + 0.5, 200)
+    ax.plot(x, (-w[0] * x - b) / w[1], label="granica")
+    ax.plot(x, (-w[0] * x - b + 1) / w[1], "--", label="margines +1")
+    ax.plot(x, (-w[0] * x - b - 1) / w[1], "--", label="margines -1")
+
+    ax.set_ylim(X[:, 1].min() - 0.5, X[:, 1].max() + 0.5)
+    ax.set_xlabel("x1")
+    ax.set_title(title)
+    ax.grid(True)
+    ax.legend()
