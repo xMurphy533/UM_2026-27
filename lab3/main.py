@@ -1,6 +1,6 @@
 from sklearn.datasets import make_blobs
 import numpy as np
-from project.implementations.mySVM import LinearSVM
+from project.implementations.mySVM import MyLinearSVM
 
 RANDOM_STATE = 42
 
@@ -13,7 +13,7 @@ X, y_01 = make_blobs(
 
 y = np.where(y_01 == 0, -1, 1)
 
-model = LinearSVM(tempo_uczenia=0.001, C=1.0, ilosc_iteracji=3000)
+model = MyLinearSVM(tempo_uczenia=0.001, C=1.0, ilosc_iteracji=3000)
 model.fit(X, y)
 
 predykcje = model.predict(X)
@@ -36,18 +36,18 @@ dokladnosc = np.mean(predykcje == y)
 print("Czy model potrafi rozdzielić prosty zbiór liniowo separowalny?")
 print("Dokładność klasyfikacji (%): ", {dokladnosc * 100})
 
-model_duze_c = LinearSVM(tempo_uczenia=0.001, C=100.0, ilosc_iteracji=3000)
+model_duze_c = MyLinearSVM(tempo_uczenia=0.001, C=100.0, ilosc_iteracji=3000)
 model_duze_c.fit(X, y)
 print("Co dzieje się po zmianie C?")
 print(f"Norma w dla C=1.0: {np.linalg.norm(model.w):.4f}")
 print(f"Norma w dla C=100.0: {np.linalg.norm(model_duze_c.w):.4f}")
 
-model_szybki = LinearSVM(tempo_uczenia=0.5, C=1.0, ilosc_iteracji=3000)
+model_szybki = MyLinearSVM(tempo_uczenia=0.5, C=1.0, ilosc_iteracji=3000)
 model_szybki.fit(X, y)
 print("Co dzieje się po zmianie learning_rate?")
 print(f"Duży learning_rate, wektor w: {model_szybki.w}")
 
-model_malo_iteracji = LinearSVM(tempo_uczenia=0.001, C=1.0, ilosc_iteracji=10)
+model_malo_iteracji = MyLinearSVM(tempo_uczenia=0.001, C=1.0, ilosc_iteracji=10)
 model_malo_iteracji.fit(X, y)
 dokladnosc_malo_iter = np.mean(model_malo_iteracji.predict(X) == y)
 print("Co dzieje się po zmianie liczby iteracji?")

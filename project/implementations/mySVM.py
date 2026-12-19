@@ -1,7 +1,7 @@
 import numpy as np
 
 
-class LinearSVM:
+class MyLinearSVM:
     def __init__(self, tempo_uczenia, C, ilosc_iteracji):
         self.w = None
         self.b = None
