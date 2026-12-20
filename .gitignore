@@ -1,0 +1,45 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environments & uv
+.venv/
+venv/
+ENV/
+.uv/
+
+# Jupyter / IPython
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# IDEs & editors (JetBrains / VS Code)
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs, data & local secrets
+*.log
+.env
+.env.*
+!.env.example
+*.sqlite
+*.db
+data/raw/
+models/
+checkpoints/
+
+# Test & coverage
+.pytest_cache/
+.coverage
+htmlcov/
