@@ -4,7 +4,7 @@ Pima Indians Diabetes — zadanie klasyfikacji binarnej (prognozowanie wystąpie
 - ciśnienie krwi;
 - insulina;
 - wiek.
-- 
+
 Wszystkie cechy są liczbowe, ale mają zupełnie różne skale, są ze sobą skorelowane oraz zawierają ukryte braki zakodowane jako zera, a klasy nie są idealnie zbalansowane.
 
 ## Wybrane metody

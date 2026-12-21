@@ -91,7 +91,7 @@ class MyDecisionTreeClassifier:
         )
         return wezel
 
-    def predykcja_probki(selfself, x, wezel):
+    def predykcja_probki(self, x, wezel):
         while wezel.wartosc is None:
             if x[wezel.cecha] <= wezel.prog:
                 wezel = wezel.dziecko_lewe
